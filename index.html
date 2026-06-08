@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Neo Design</title>
+
+<link rel="stylesheet"
+href="https://www.w3schools.com/w3css/4/w3.css">
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+}
+
+.logo{
+    width:80px;
+}
+
+.mySlides{
+    display:none;
+}
+
+.slide-img{
+    width:100%;
+    height:450px;
+    object-fit:cover;
+}
+
+.slide-container{
+    position:relative;
+}
+
+.descricao{
+    background:#f1f1f1;
+    padding:15px;
+    text-align:center;
+}
+
+footer{
+    margin-top:30px;
+}
+
+.social a{
+    text-decoration:none;
+    margin:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<nav class="w3-sidebar w3-bar-block w3-black w3-card"
+style="width:220px">
+
+<h3 class="w3-bar-item">Neo Design</h3>
+
+<a href="#inicio" class="w3-bar-item w3-button">
+Início
+</a>
+
+<a href="#servicos" class="w3-bar-item w3-button">
+Serviços / Produtos
+</a>
+
+<a href="#contato" class="w3-bar-item w3-button">
+Contato
+</a>
+
+</nav>
+
+<!-- CONTEÚDO -->
+
+<div style="margin-left:220px">
+
+<!-- CABEÇALHO -->
+
+<header id="inicio"
+class="w3-container w3-blue w3-center">
+
+<br>
+
+<img src="logo.png" class="logo">
+
+<h1>Neo Design</h1>
+
+<h3>Transformando ideias em inovação digital</h3>
+
+<br>
+
+</header>
+
+<!-- SERVIÇOS -->
+
+<section id="servicos"
+class="w3-container">
+
+<h2 class="w3-center">
+Serviços e Produtos
+</h2>
+
+<p class="w3-center">
+Conheça algumas soluções oferecidas pela Neo Design.
+</p>
+
+<div class="w3-content slide-container">
+
+<!-- Slide 1 -->
+
+<div class="mySlides">
+
+<img src="web.jpg"
+class="slide-img">
+
+<div class="descricao">
+<h3>Desenvolvimento Web</h3>
+<p>
+Criação de sites modernos,
+responsivos e profissionais.
+</p>
+</div>
+
+</div>
+
+<!-- Slide 2 -->
+
+<div class="mySlides">
+
+<img src="design.jpg"
+class="slide-img">
+
+<div class="descricao">
+<h3>Design Gráfico</h3>
+<p>
+Logotipos, identidade visual
+e materiais promocionais.
+</p>
+</div>
+
+</div>
+
+<!-- Slide 3 -->
+
+<div class="mySlides">
+
+<img src="marketing.jpg"
+class="slide-img">
+
+<div class="descricao">
+<h3>Marketing Digital</h3>
+<p>
+Gestão de redes sociais e
+estratégias de divulgação.
+</p>
+</div>
+
+</div>
+
+<!-- Slide 4 -->
+
+<div class="mySlides">
+
+<img src="ia.jpg"
+class="slide-img">
+
+<div class="descricao">
+<h3>Inteligência Artificial</h3>
+<p>
+Soluções inteligentes para
+automação de processos.
+</p>
+</div>
+
+</div>
+
+<button
+class="w3-button w3-black w3-display-left"
+onclick="plusDivs(-1)">
+❮
+</button>
+
+<button
+class="w3-button w3-black w3-display-right"
+onclick="plusDivs(1)">
+❯
+</button>
+
+</div>
+
+</section>
+
+<!-- CONTATO -->
+
+<section id="contato"
+class="w3-container">
+
+<h2>Contato</h2>
+
+<p>
+Email:
+contato@neodesign.com
+</p>
+
+<p>
+Telefone:
+(34) 99999-9999
+</p>
+
+</section>
+
+<!-- RODAPÉ -->
+
+<footer
+class="w3-container w3-dark-grey w3-center">
+
+<h3>Neo Design</h3>
+
+<p>
+contato@neodesign.com
+</p>
+
+<p>
+(34) 99999-9999
+</p>
+
+<div class="social">
+
+<a href="https://www.facebook.com">
+Facebook
+</a>
+
+<a href="https://www.instagram.com">
+Instagram
+</a>
+
+<a href="https://www.linkedin.com">
+LinkedIn
+</a>
+
+</div>
+
+<br>
+
+</footer>
+
+</div>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+var slideIndex = 1;
+showDivs(slideIndex);
+
+function plusDivs(n){
+    showDivs(slideIndex += n);
+}
+
+function showDivs(n){
+
+    var i;
+
+    var x =
+    document.getElementsByClassName("mySlides");
+
+    if(n > x.length){
+        slideIndex = 1;
+    }
+
+    if(n < 1){
+        slideIndex = x.length;
+    }
+
+    for(i = 0; i < x.length; i++){
+        x[i].style.display = "none";
+    }
+
+    x[slideIndex-1].style.display = "block";
+}
+
+</script>
+
+</body>
+</html>

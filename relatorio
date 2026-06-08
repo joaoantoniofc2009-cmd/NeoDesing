@@ -1,0 +1,79 @@
+# RELATÓRIO – DESENVOLVIMENTO DO SITE EMPRESA FICTÍCIA NEO DESIGN
+
+## 1. Introdução
+
+Nesta atividade foi desenvolvido um site para a empresa fictícia Neo Design, utilizando as linguagens HTML, CSS e JavaScript juntamente com o framework W3.CSS. O objetivo foi criar uma página moderna e funcional, contendo uma seção de Serviços/Produtos com o recurso de slideshow, permitindo a apresentação dinâmica dos serviços oferecidos pela empresa.
+
+## 2. Desenvolvimento da Página
+
+O site foi estruturado com os seguintes elementos:
+
+* Sidebar para navegação entre as seções.
+* Cabeçalho contendo logotipo, nome e slogan da empresa.
+* Seção Serviços/Produtos com slideshow de imagens.
+* Área de contato.
+* Rodapé com informações da empresa e redes sociais.
+
+Para a estilização visual foi utilizado CSS externo, permitindo melhor organização do código e manutenção do projeto.
+
+## 3. Uso do Slideshow
+
+O slideshow foi implementado utilizando JavaScript para permitir a navegação entre diferentes imagens e descrições dos serviços oferecidos pela empresa.
+
+Os serviços apresentados foram:
+
+* Desenvolvimento Web
+* Design Gráfico
+* Marketing Digital
+* Inteligência Artificial
+
+A utilização do slideshow trouxe diversos benefícios para o projeto, como:
+
+* Melhor aproveitamento do espaço na página.
+* Organização visual das informações.
+* Apresentação dinâmica dos serviços.
+* Melhor experiência para o usuário.
+* Aparência mais profissional do site.
+
+## 4. Estilização dos Botões
+
+Os botões do slideshow foram personalizados utilizando CSS, recebendo:
+
+* Bordas arredondadas.
+* Efeito de destaque ao passar o mouse.
+* Cores compatíveis com a identidade visual da empresa.
+* Animações suaves de interação.
+
+Esses recursos melhoraram a navegação e tornaram o site mais agradável visualmente.
+
+## 5. Possíveis Erros Encontrados
+
+Durante o desenvolvimento de páginas web podem ocorrer alguns erros comuns, como:
+
+* Caminho incorreto das imagens.
+* Tags HTML não fechadas corretamente.
+* Falta de importação do framework W3.CSS.
+* Erros na escrita das funções JavaScript.
+* Incompatibilidade entre nomes de arquivos e códigos utilizados.
+
+Para evitar esses problemas, foi realizada a revisão do código e testes no navegador.
+
+## 6. Utilização da Inteligência Artificial
+
+A Inteligência Artificial foi utilizada como ferramenta de apoio técnico durante o desenvolvimento do projeto.
+
+A IA auxiliou nas seguintes etapas:
+
+* Planejamento da estrutura da página.
+* Criação do código HTML.
+* Desenvolvimento do arquivo CSS.
+* Implementação do slideshow em JavaScript.
+* Sugestões de layout e organização visual.
+* Identificação de possíveis erros de programação.
+* Produção da documentação e relatório do projeto.
+
+A utilização da IA contribuiu para acelerar o desenvolvimento, melhorar a organização do código e facilitar o aprendizado dos conceitos relacionados ao desenvolvimento web.
+
+## 7. Conclusão
+
+A atividade permitiu aplicar conhecimentos de HTML, CSS, JavaScript e W3.CSS na criação de um site funcional para uma empresa fictícia. A implementação do slideshow tornou a apresentação dos serviços mais dinâmica e profissional. Além disso, o uso da Inteligência Artificial demonstrou ser uma ferramenta importante de apoio ao desenvolvimento, auxiliando na resolução de dúvidas, na criação de códigos e na melhoria da qualidade final do projeto.
